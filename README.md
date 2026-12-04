@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Elham 👋
 
-<!--
-**elham-zahedi/elham-zahedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Administrator in Germany with a Master's in Information Security.
+I build and break things in my Kubernetes homelab and document every fix.
 
-Here are some ideas to get you started:
+**Currently:** running openDesk on Kubernetes (Proxmox, Kubespray, Longhorn, Keycloak/AD SSO)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- [k8s-opendesk-homelab](https://github.com/elham-zahedi/k8s-opendesk-homelab) – build guides, automation scripts and troubleshooting runbooks
+- [openDesk upstream issues](https://gitlab.opencode.de/elham-zahedi) – bugs I found and reported to the official openDesk project
+
+### Writing
+- [My articles on Medium](https://medium.com/@zahedifard.elham) – the homelab story, part 1 and 2
+
+### Stack
+Kubernetes · Proxmox VE · Docker · Linux · Ansible · Helm · Windows Server · Active Directory · Keycloak
+
+**Languages:** German (C1) · English · Persian
+
+🔗 [LinkedIn](https://www.linkedin.com/in/elham-zahedi/)
